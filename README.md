@@ -11,7 +11,7 @@ It uses **EJS** for a minimal UI, focusing mainly on backend functionality and l
 ### 🔐 **Authentication**
 - User **registration**, **login**, and **logout** using **JWT (JSON Web Token)**.
 - Passwords are hashed using **bcrypt** before saving.
-- Protected routes to ensure secure access.
+- Protected routes to ensure secure access...
 
 ### 🧾 **Post Management**
 - Users can **create**, **edit**, **like**, and **view** text-based posts.
